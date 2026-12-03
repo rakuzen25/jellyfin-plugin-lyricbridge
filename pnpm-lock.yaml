@@ -230,8 +230,8 @@ importers:
   frontend:
     dependencies:
       lucide:
-        specifier: 1.85.0
-        version: 1.85.0
+        specifier: 1.86.0
+        version: 1.86.0
     devDependencies:
       '@types/node':
         specifier: 26.6.11
@@ -1466,8 +1466,8 @@ packages:
   lru-cache@10.4.3:
     resolution: {integrity: sha512-JNAzZcXrCt42VGLuYz0zfAzDfAvJWW6AfYlDBQyDV5DClI2m5sAmK+OIO7s59XfsRsWHp02jAJrRadPRGTt6SQ==}
 
-  lucide@1.85.0:
-    resolution: {integrity: sha512-RwJ+Lf5OLKNfRGPTazsWwZhP8fgSYIjvX/hgcV7tTAneTngRpPFPytODYxmAkWlVw8h2TvFfCzMK2zWc63b8mw==}
+  lucide@1.86.0:
+    resolution: {integrity: sha512-QW+5u5PhsDCq8ppkxAnmEV9Xaw4XYUSczqT0yvCZ2JBpDYe1ohuPyMFq6i6tdlJBGhKmZD6F27mrdi9NxA2+0g==}
 
   markdown-extensions@2.0.0:
     resolution: {integrity: sha512-o5vL7aDWatOTX8LzaS1WMoaoxIiLRQJuIKKe2wAw6IeULDHaqbiqiggmx+pKvZDb1Sj+pE46Sn1T7lCqfFtg1Q==}
@@ -3142,7 +3142,7 @@ snapshots:
 
   lru-cache@10.4.3: {}
 
-  lucide@1.85.0: {}
+  lucide@1.86.0: {}
 
   markdown-extensions@2.0.0: {}
 
