@@ -200,8 +200,8 @@ importers:
         specifier: 6.50.0
         version: 6.50.0
       prettier:
-        specifier: 3.10.1
-        version: 3.10.1
+        specifier: 3.10.2
+        version: 3.10.2
       remark-cli:
         specifier: 12.0.1
         version: 12.0.1(supports-color@9.4.0)
@@ -230,8 +230,8 @@ importers:
   frontend:
     dependencies:
       lucide:
-        specifier: 1.86.0
-        version: 1.86.0
+        specifier: 1.87.0
+        version: 1.87.0
     devDependencies:
       '@types/node':
         specifier: 26.6.11
@@ -1466,8 +1466,8 @@ packages:
   lru-cache@10.4.3:
     resolution: {integrity: sha512-JNAzZcXrCt42VGLuYz0zfAzDfAvJWW6AfYlDBQyDV5DClI2m5sAmK+OIO7s59XfsRsWHp02jAJrRadPRGTt6SQ==}
 
-  lucide@1.86.0:
-    resolution: {integrity: sha512-QW+5u5PhsDCq8ppkxAnmEV9Xaw4XYUSczqT0yvCZ2JBpDYe1ohuPyMFq6i6tdlJBGhKmZD6F27mrdi9NxA2+0g==}
+  lucide@1.87.0:
+    resolution: {integrity: sha512-oHQ4FKk2WvLJIJBPEFCEFl1mDRbCU5PYIEoeoMjCfueq3oIyaDvF0F1uHCvn3AjIGrmydl2XQ5+KJBHyf6x40Q==}
 
   markdown-extensions@2.0.0:
     resolution: {integrity: sha512-o5vL7aDWatOTX8LzaS1WMoaoxIiLRQJuIKKe2wAw6IeULDHaqbiqiggmx+pKvZDb1Sj+pE46Sn1T7lCqfFtg1Q==}
@@ -1741,8 +1741,8 @@ packages:
     resolution: {integrity: sha512-vkcDPrRZo1QZLbn5RLGPpg/WmIQ65qoWWhcGKf/b5eplkkarX0m9z8ppCat4mlOqUsWpyNuYgO3VRyrYHSzX5g==}
     engines: {node: '>= 0.8.0'}
 
-  prettier@3.10.1:
-    resolution: {integrity: sha512-70vp3ZUYoPlFbF9uiTdXHUUCGEIp7d4+6p+8DYbkm2jP7x/3i/paXVF6dopSI3zd/CEitrZN1rc4i85xWmmXlg==}
+  prettier@3.10.2:
+    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -3142,7 +3142,7 @@ snapshots:
 
   lru-cache@10.4.3: {}
 
-  lucide@1.86.0: {}
+  lucide@1.87.0: {}
 
   markdown-extensions@2.0.0: {}
 
@@ -3643,7 +3643,7 @@ snapshots:
 
   prelude-ls@1.2.1: {}
 
-  prettier@3.10.1: {}
+  prettier@3.10.2: {}
 
   proc-log@4.2.0: {}
 
