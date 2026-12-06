@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.3.5](https://github.com/rakuzen25/jellyfin-plugin-lyricbridge/compare/v0.3.4...v0.3.5) (2026-12-06)
+
+
+### Bug Fixes
+
+* **deps:** update dependency lucide to v1.62.0 ([#72](https://github.com/rakuzen25/jellyfin-plugin-lyricbridge/issues/72)) ([fc38064](https://github.com/rakuzen25/jellyfin-plugin-lyricbridge/commit/fc3806466ae6edb4466ef7eff099bef7403ccdfb))
+* **deps:** update dependency lucide to v1.86.0 ([#86](https://github.com/rakuzen25/jellyfin-plugin-lyricbridge/issues/86)) ([8d45919](https://github.com/rakuzen25/jellyfin-plugin-lyricbridge/commit/8d45919d9624211ac2d02ae4da3c59278afbaa71))
+* **deps:** update routine dependency updates ([#87](https://github.com/rakuzen25/jellyfin-plugin-lyricbridge/issues/87)) ([11bcc0f](https://github.com/rakuzen25/jellyfin-plugin-lyricbridge/commit/11bcc0fd418dea9c5302421e51c89c36a8b0ad1f))
+
 ## [0.3.4](https://github.com/rakuzen25/jellyfin-plugin-lyricbridge/compare/v0.3.3...v0.3.4) (2026-10-27)
 
 
