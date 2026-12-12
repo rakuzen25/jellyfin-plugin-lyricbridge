@@ -7,7 +7,7 @@ dependencies = [
 ]
 
 [tool.uv]
-required-version = "==0.13.13"
+required-version = "==0.13.14"
 python-preference = "only-managed"
 exclude-newer = "1 day"
 
